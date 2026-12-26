@@ -4,7 +4,7 @@
 
 | 文件 | 是什么 | 来源 |
 | --- | --- | --- |
-| `banner.png` | 组织主页头图：`logo01` 官方锁版右接 IUIN 字标 | 由学院官网 `CUHK-SAI-Logo-01_1.png` 与 IUIN 字标拼合；字标用 Noto Serif Display Black 排版，取色自 AICC 视觉（藏蓝 `#011071` / 橙 `#FD6B05`） |
+| `banner.png` | 组织主页头图：`logo01` 官方锁版右接 IUIN 字标（含中文字标） | 由学院官网 `CUHK-SAI-Logo-01_1.png`、IUIN 字标与 `产学研创新网络` 中文字标拼合；字标用 Noto Serif Display Black 排版，取色自 AICC 视觉（藏蓝 `#011071` / 橙 `#FD6B05`） |
 | `logo01.webp` | 校徽 + 中英文校名 + 学院标识 + 中英文院名（完整横版） | 学院官网 `CUHK-SAI-Logo-01_1.png` |
 | `avatar.png` | 组织头像（460×460）：IUIN 字标 + 橙色短线 | 由 `iuin-wordmark.png` 排版生成 |
 | `iuin-wordmark.png` | IUIN 字标（透明底，720×217） | 排版生成；学院官网没有 IUIN 的独立 logo |
