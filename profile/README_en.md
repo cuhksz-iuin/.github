@@ -10,7 +10,7 @@
 
 ---
 
-Industry-University Innovation Network (IUIN) is an MPhil research group under the Center for Academia-Industry Innovation and Collaboration (AICC) at the School of Artificial Intelligence, CUHK-Shenzhen. It focuses on AI industry practice, connecting frontier AI research with real industry needs through joint R&D, internships, and workshops.
+Industry-University Innovation Network (IUIN) is an MPhil research group under the [Center for Academia-Industry Innovation and Collaboration (AICC)](https://github.com/cuhksz-aicc) at the School of Artificial Intelligence, CUHK-Shenzhen. It focuses on AI industry practice, connecting frontier AI research with real industry needs through joint R&D, internships, and workshops.
 
 Focused areas: industrial collaboration, technology transfer and IP, capstone projects, and AI competency building.
 
